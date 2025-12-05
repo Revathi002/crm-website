@@ -1325,7 +1325,7 @@
                     <li>CRM</li>
                 </ul>
               </div>
-              
+              <!-- revethi -->
               <?php include('includes/inklidox-logo.php'); ?>
            </div>
 
