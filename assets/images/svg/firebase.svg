@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" fill="none" viewBox="0 0 25 24" id="firebase">
+  <rect width="24" height="24" x=".463" fill="url(#paint0_linear_302_4656)" rx="8"></rect>
+  <path fill="#fff" fill-rule="evenodd" d="M7.53817 13.7525L11.0794 7.11273L9.49828 4.19216C9.32954 3.88048 8.86064 3.96627 8.81317 4.31749L7.53817 13.7525ZM18.2588 16.8858L12.8061 19.953C12.6946 20.0157 12.5584 20.0157 12.4469 19.953L7.18675 16.9941C6.97535 16.8752 6.93582 16.5874 7.10732 16.4158L16.1633 7.35988C16.3718 7.15133 16.7288 7.2622 16.7825 7.55219L18.4395 16.4998C18.468 16.6539 18.3954 16.8089 18.2588 16.8858ZM14.129 8.35816L7.94998 14.5371L12.3167 6.34946C12.4519 6.09612 12.8127 6.08965 12.9568 6.33799L14.129 8.35816Z" clip-rule="evenodd"></path>
+  <defs>
+    <linearGradient id="paint0_linear_302_4656" x1=".463" x2="24.463" y1="12" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ED6D6B"></stop>
+      <stop offset="1" stop-color="#F0B076"></stop>
+    </linearGradient>
+  </defs>
+</svg>

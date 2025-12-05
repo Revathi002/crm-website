@@ -1,0 +1,770 @@
+/*!
+*    ______ _       _   _
+*    |  ____| |     | | (_)
+*    | |__  | | __ _| |_ _  ___ ___  _ __
+*    |  __| | |/ _` | __| |/ __/ _ \| '_ \
+*    | |    | | (_| | |_| | (_| (_) | | | |
+*    |_|    |_|\__,_|\__|_|\___\___/|_| |_|
+*
+*         https://www.flaticon.com
+*/
+
+@font-face {
+    font-family: "flaticon_normal-icon";
+    src: url("./flaticon_normal-icon.woff2?277e3b5e99df348eb9801f13e43c6c32") format("woff2"),
+url("./flaticon_normal-icon.woff?277e3b5e99df348eb9801f13e43c6c32") format("woff"),
+url("./flaticon_normal-icon.eot?277e3b5e99df348eb9801f13e43c6c32#iefix") format("embedded-opentype"),
+url("./flaticon_normal-icon.ttf?277e3b5e99df348eb9801f13e43c6c32") format("truetype"),
+url("./flaticon_normal-icon.svg?277e3b5e99df348eb9801f13e43c6c32#flaticon_normal-icon") format("svg")
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_normal-icon !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-right-arrow:before {
+    content: "\f101";
+}
+.flaticon-right-arrow-1:before {
+    content: "\f102";
+}
+.flaticon-arrow-down-sign-to-navigate:before {
+    content: "\f103";
+}
+.flaticon-down-arrow:before {
+    content: "\f104";
+}
+.flaticon-arrow:before {
+    content: "\f105";
+}
+.flaticon-fast-forward:before {
+    content: "\f106";
+}
+.flaticon-down-arrow-1:before {
+    content: "\f107";
+}
+.flaticon-next:before {
+    content: "\f108";
+}
+.flaticon-right-arrow-2:before {
+    content: "\f109";
+}
+.flaticon-fast-forward-double-right-arrows-symbol:before {
+    content: "\f10a";
+}
+.flaticon-curve-down-arrow:before {
+    content: "\f10b";
+}
+.flaticon-left-arrow:before {
+    content: "\f10c";
+}
+.flaticon-right:before {
+    content: "\f10d";
+}
+.flaticon-down-arrow-2:before {
+    content: "\f10e";
+}
+.flaticon-up-arrow:before {
+    content: "\f10f";
+}
+.flaticon-arrow-right:before {
+    content: "\f110";
+}
+.flaticon-next-1:before {
+    content: "\f111";
+}
+.flaticon-right-1:before {
+    content: "\f112";
+}
+.flaticon-instagram:before {
+    content: "\f113";
+}
+.flaticon-facebook:before {
+    content: "\f114";
+}
+.flaticon-tiktok:before {
+    content: "\f115";
+}
+.flaticon-whatsapp:before {
+    content: "\f116";
+}
+.flaticon-linkedin:before {
+    content: "\f117";
+}
+.flaticon-youtube:before {
+    content: "\f118";
+}
+.flaticon-facebook-1:before {
+    content: "\f119";
+}
+.flaticon-tik-tok:before {
+    content: "\f11a";
+}
+.flaticon-social:before {
+    content: "\f11b";
+}
+.flaticon-whatsapp-1:before {
+    content: "\f11c";
+}
+.flaticon-call:before {
+    content: "\f11d";
+}
+.flaticon-phone-call:before {
+    content: "\f11e";
+}
+.flaticon-support:before {
+    content: "\f11f";
+}
+.flaticon-mail:before {
+    content: "\f120";
+}
+.flaticon-email:before {
+    content: "\f121";
+}
+.flaticon-email-1:before {
+    content: "\f122";
+}
+.flaticon-email-2:before {
+    content: "\f123";
+}
+.flaticon-envelope:before {
+    content: "\f124";
+}
+.flaticon-location:before {
+    content: "\f125";
+}
+.flaticon-location-1:before {
+    content: "\f126";
+}
+.flaticon-placeholder:before {
+    content: "\f127";
+}
+.flaticon-location-2:before {
+    content: "\f128";
+}
+.flaticon-placeholder-1:before {
+    content: "\f129";
+}
+.flaticon-location-pin:before {
+    content: "\f12a";
+}
+.flaticon-youtube-1:before {
+    content: "\f12b";
+}
+.flaticon-question:before {
+    content: "\f12c";
+}
+.flaticon-question-1:before {
+    content: "\f12d";
+}
+.flaticon-question-2:before {
+    content: "\f12e";
+}
+.flaticon-rating:before {
+    content: "\f12f";
+}
+.flaticon-best-customer-experience:before {
+    content: "\f130";
+}
+.flaticon-brand:before {
+    content: "\f131";
+}
+.flaticon-brand-1:before {
+    content: "\f132";
+}
+.flaticon-reliability:before {
+    content: "\f133";
+}
+.flaticon-badge:before {
+    content: "\f134";
+}
+.flaticon-product:before {
+    content: "\f135";
+}
+.flaticon-order:before {
+    content: "\f136";
+}
+.flaticon-right-arrow-3:before {
+    content: "\f137";
+}
+.flaticon-upload:before {
+    content: "\f138";
+}
+.flaticon-arrow-up:before {
+    content: "\f139";
+}
+.flaticon-up-arrow-1:before {
+    content: "\f13a";
+}
+.flaticon-call-1:before {
+    content: "\f13b";
+}
+.flaticon-phone:before {
+    content: "\f13c";
+}
+.flaticon-virtual-assistants:before {
+    content: "\f13d";
+}
+.flaticon-phone-call-1:before {
+    content: "\f13e";
+}
+.flaticon-telephone:before {
+    content: "\f13f";
+}
+.flaticon-facebook-2:before {
+    content: "\f140";
+}
+.flaticon-facebook-logo:before {
+    content: "\f141";
+}
+.flaticon-social-1:before {
+    content: "\f142";
+}
+.flaticon-linkedin-1:before {
+    content: "\f143";
+}
+.flaticon-house:before {
+    content: "\f144";
+}
+.flaticon-home:before {
+    content: "\f145";
+}
+.flaticon-checked:before {
+    content: "\f146";
+}
+.flaticon-check:before {
+    content: "\f147";
+}
+.flaticon-check-mark:before {
+    content: "\f148";
+}
+.flaticon-check-1:before {
+    content: "\f149";
+}
+.flaticon-check-mark-1:before {
+    content: "\f14a";
+}
+.flaticon-check-mark-2:before {
+    content: "\f14b";
+}
+.flaticon-menu-bar:before {
+    content: "\f14c";
+}
+.flaticon-location-3:before {
+    content: "\f14d";
+}
+.flaticon-maps:before {
+    content: "\f14e";
+}
+.flaticon-calendar:before {
+    content: "\f14f";
+}
+.flaticon-calendar-1:before {
+    content: "\f150";
+}
+.flaticon-calendar-2:before {
+    content: "\f151";
+}
+.flaticon-calendar-3:before {
+    content: "\f152";
+}
+.flaticon-telephone-1:before {
+    content: "\f153";
+}
+.flaticon-telephone-2:before {
+    content: "\f154";
+}
+.flaticon-telephone-3:before {
+    content: "\f155";
+}
+.flaticon-phone-1:before {
+    content: "\f156";
+}
+.flaticon-telephone-4:before {
+    content: "\f157";
+}
+.flaticon-up-arrow-2:before {
+    content: "\f158";
+}
+.flaticon-upload-1:before {
+    content: "\f159";
+}
+.flaticon-circle-button:before {
+    content: "\f15a";
+}
+.flaticon-star:before {
+    content: "\f15b";
+}
+.flaticon-customer-service:before {
+    content: "\f15c";
+}
+.flaticon-calling:before {
+    content: "\f15d";
+}
+.flaticon-video-call:before {
+    content: "\f15e";
+}
+.flaticon-phone-2:before {
+    content: "\f15f";
+}
+.flaticon-phone-call-2:before {
+    content: "\f160";
+}
+.flaticon-email-3:before {
+    content: "\f161";
+}
+.flaticon-email-marketing:before {
+    content: "\f162";
+}
+.flaticon-email-4:before {
+    content: "\f163";
+}
+.flaticon-email-5:before {
+    content: "\f164";
+}
+.flaticon-write-mail:before {
+    content: "\f165";
+}
+.flaticon-open:before {
+    content: "\f166";
+}
+.flaticon-business:before {
+    content: "\f167";
+}
+.flaticon-instagram-1:before {
+    content: "\f168";
+}
+.flaticon-instagram-2:before {
+    content: "\f169";
+}
+.flaticon-pinterest:before {
+    content: "\f16a";
+}
+.flaticon-pinterest-1:before {
+    content: "\f16b";
+}
+.flaticon-pinterest-2:before {
+    content: "\f16c";
+}
+.flaticon-home-1:before {
+    content: "\f16d";
+}
+.flaticon-home-2:before {
+    content: "\f16e";
+}
+.flaticon-loan:before {
+    content: "\f16f";
+}
+.flaticon-home-3:before {
+    content: "\f170";
+}
+.flaticon-home-4:before {
+    content: "\f171";
+}
+.flaticon-right-arrow-4:before {
+    content: "\f172";
+}
+.flaticon-curved-arrow:before {
+    content: "\f173";
+}
+.flaticon-right-arrow-5:before {
+    content: "\f174";
+}
+.flaticon-arrow-1:before {
+    content: "\f175";
+}
+.flaticon-scribble:before {
+    content: "\f176";
+}
+.flaticon-curved-arrow-with-broken-line:before {
+    content: "\f177";
+}
+.flaticon-arrow-2:before {
+    content: "\f178";
+}
+.flaticon-left-arrow-1:before {
+    content: "\f179";
+}
+.flaticon-left-arrow-2:before {
+    content: "\f17a";
+}
+.flaticon-hamburger:before {
+    content: "\f17b";
+}
+.flaticon-menu:before {
+    content: "\f17c";
+}
+.flaticon-menu-1:before {
+    content: "\f17d";
+}
+.flaticon-hamburger-1:before {
+    content: "\f17e";
+}
+.flaticon-close:before {
+    content: "\f17f";
+}
+.flaticon-cancel:before {
+    content: "\f180";
+}
+.flaticon-cancel-1:before {
+    content: "\f181";
+}
+.flaticon-cancel-2:before {
+    content: "\f182";
+}
+.flaticon-printing:before {
+    content: "\f183";
+}
+.flaticon-file:before {
+    content: "\f184";
+}
+.flaticon-file-1:before {
+    content: "\f185";
+}
+.flaticon-arrow-3:before {
+    content: "\f186";
+}
+.flaticon-down-arrow-3:before {
+    content: "\f187";
+}
+.flaticon-plus:before {
+    content: "\f188";
+}
+.flaticon-globe:before {
+    content: "\f189";
+}
+.flaticon-world-wide-web:before {
+    content: "\f18a";
+}
+.flaticon-bullet-point:before {
+    content: "\f18b";
+}
+.flaticon-reels:before {
+    content: "\f18c";
+}
+.flaticon-hamburger-2:before {
+    content: "\f18d";
+}
+.flaticon-menu-2:before {
+    content: "\f18e";
+}
+.flaticon-menu-3:before {
+    content: "\f18f";
+}
+.flaticon-open-menu:before {
+    content: "\f190";
+}
+.flaticon-waffle-menu:before {
+    content: "\f191";
+}
+.flaticon-main-menu:before {
+    content: "\f192";
+}
+.flaticon-close-1:before {
+    content: "\f193";
+}
+.flaticon-close-button:before {
+    content: "\f194";
+}
+.flaticon-delete:before {
+    content: "\f195";
+}
+.flaticon-close-button-1:before {
+    content: "\f196";
+}
+.flaticon-delete-1:before {
+    content: "\f197";
+}
+.flaticon-cross:before {
+    content: "\f198";
+}
+.flaticon-menu-4:before {
+    content: "\f199";
+}
+.flaticon-hamburger-3:before {
+    content: "\f19a";
+}
+.flaticon-hamburger-4:before {
+    content: "\f19b";
+}
+.flaticon-menu-5:before {
+    content: "\f19c";
+}
+.flaticon-alignment:before {
+    content: "\f19d";
+}
+.flaticon-star-1:before {
+    content: "\f19e";
+}
+.flaticon-pointed-star:before {
+    content: "\f19f";
+}
+.flaticon-social-media:before {
+    content: "\f1a0";
+}
+.flaticon-twitter:before {
+    content: "\f1a1";
+}
+.flaticon-right-arrow-6:before {
+    content: "\f1a2";
+}
+.flaticon-right-down:before {
+    content: "\f1a3";
+}
+.flaticon-telephone-call:before {
+    content: "\f1a4";
+}
+.flaticon-phone-call-3:before {
+    content: "\f1a5";
+}
+.flaticon-phone-call-4:before {
+    content: "\f1a6";
+}
+.flaticon-telephone-call-1:before {
+    content: "\f1a7";
+}
+.flaticon-telephone-5:before {
+    content: "\f1a8";
+}
+.flaticon-phone-3:before {
+    content: "\f1a9";
+}
+.flaticon-quote:before {
+    content: "\f1aa";
+}
+.flaticon-quote-1:before {
+    content: "\f1ab";
+}
+.flaticon-quote-2:before {
+    content: "\f1ac";
+}
+.flaticon-right-2:before {
+    content: "\f1ad";
+}
+.flaticon-left:before {
+    content: "\f1ae";
+}
+.flaticon-text:before {
+    content: "\f1af";
+}
+.flaticon-left-quote:before {
+    content: "\f1b0";
+}
+.flaticon-dialog:before {
+    content: "\f1b1";
+}
+.flaticon-right-quote:before {
+    content: "\f1b2";
+}
+.flaticon-facebook-app-symbol:before {
+    content: "\f1b3";
+}
+.flaticon-facebook-3:before {
+    content: "\f1b4";
+}
+.flaticon-facebook-4:before {
+    content: "\f1b5";
+}
+.flaticon-facebook-5:before {
+    content: "\f1b6";
+}
+.flaticon-social-media-1:before {
+    content: "\f1b7";
+}
+.flaticon-instagram-logo:before {
+    content: "\f1b8";
+}
+.flaticon-youtube-2:before {
+    content: "\f1b9";
+}
+.flaticon-youtube-3:before {
+    content: "\f1ba";
+}
+.flaticon-youtube-4:before {
+    content: "\f1bb";
+}
+.flaticon-play:before {
+    content: "\f1bc";
+}
+.flaticon-youtube-5:before {
+    content: "\f1bd";
+}
+.flaticon-next-2:before {
+    content: "\f1be";
+}
+.flaticon-right-arrows:before {
+    content: "\f1bf";
+}
+.flaticon-right-arrow-7:before {
+    content: "\f1c0";
+}
+.flaticon-arrow-4:before {
+    content: "\f1c1";
+}
+.flaticon-down-right:before {
+    content: "\f1c2";
+}
+.flaticon-flash-sale:before {
+    content: "\f1c3";
+}
+.flaticon-play-button:before {
+    content: "\f1c4";
+}
+.flaticon-play-button-1:before {
+    content: "\f1c5";
+}
+.flaticon-play-1:before {
+    content: "\f1c6";
+}
+.flaticon-right-arrow-8:before {
+    content: "\f1c7";
+}
+.flaticon-left-chevron:before {
+    content: "\f1c8";
+}
+.flaticon-back:before {
+    content: "\f1c9";
+}
+.flaticon-left-1:before {
+    content: "\f1ca";
+}
+.flaticon-arrow-down:before {
+    content: "\f1cb";
+}
+.flaticon-down-right-1:before {
+    content: "\f1cc";
+}
+.flaticon-down-right-arrow:before {
+    content: "\f1cd";
+}
+.flaticon-right-down-1:before {
+    content: "\f1ce";
+}
+.flaticon-arrow-5:before {
+    content: "\f1cf";
+}
+.flaticon-call-2:before {
+    content: "\f1d0";
+}
+.flaticon-phone-call-5:before {
+    content: "\f1d1";
+}
+.flaticon-telephone-6:before {
+    content: "\f1d2";
+}
+.flaticon-viber:before {
+    content: "\f1d3";
+}
+.flaticon-telephone-call-2:before {
+    content: "\f1d4";
+}
+.flaticon-phone-4:before {
+    content: "\f1d5";
+}
+.flaticon-phone-5:before {
+    content: "\f1d6";
+}
+.flaticon-phone-call-6:before {
+    content: "\f1d7";
+}
+.flaticon-phone-6:before {
+    content: "\f1d8";
+}
+.flaticon-phone-call-7:before {
+    content: "\f1d9";
+}
+.flaticon-phone-7:before {
+    content: "\f1da";
+}
+.flaticon-mail-1:before {
+    content: "\f1db";
+}
+.flaticon-email-6:before {
+    content: "\f1dc";
+}
+.flaticon-mail-2:before {
+    content: "\f1dd";
+}
+.flaticon-email-7:before {
+    content: "\f1de";
+}
+.flaticon-mail-3:before {
+    content: "\f1df";
+}
+.flaticon-mail-4:before {
+    content: "\f1e0";
+}
+.flaticon-email-8:before {
+    content: "\f1e1";
+}
+.flaticon-location-pin-1:before {
+    content: "\f1e2";
+}
+.flaticon-maps-and-flags:before {
+    content: "\f1e3";
+}
+.flaticon-pin:before {
+    content: "\f1e4";
+}
+.flaticon-pin-1:before {
+    content: "\f1e5";
+}
+.flaticon-map:before {
+    content: "\f1e6";
+}
+.flaticon-instagram-3:before {
+    content: "\f1e7";
+}
+.flaticon-facebook-logo-1:before {
+    content: "\f1e8";
+}
+.flaticon-video:before {
+    content: "\f1e9";
+}
+.flaticon-support-1:before {
+    content: "\f1ea";
+}
+.flaticon-clock:before {
+    content: "\f1eb";
+}
+.flaticon-clock-1:before {
+    content: "\f1ec";
+}
+.flaticon-time:before {
+    content: "\f1ed";
+}
+.flaticon-clock-2:before {
+    content: "\f1ee";
+}
+.flaticon-time-1:before {
+    content: "\f1ef";
+}
+.flaticon-twitter-1:before {
+    content: "\f1f0";
+}
+.flaticon-twitter-2:before {
+    content: "\f1f1";
+}
+.flaticon-logos:before {
+    content: "\f1f2";
+}
+.flaticon-twitter-3:before {
+    content: "\f1f3";
+}
+.flaticon-linkedin-2:before {
+    content: "\f1f4";
+}
+.flaticon-linkedin-4:before {
+    content: "\f1f5";
+}
+.flaticon-linkedin-3:before {
+    content: "\f1f6";
+}
+
